@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or discuss this software, please cite it as below."
+title: "ViaCrop: Geospatial Intelligence Platform"
+type: software
+authors:
+  - family-names: "Pereira de Souza"
+    given-names: "Flavia Luize"
+year: 2026
+license: "LicenseRef-ViaCrop-Portfolio-Evaluation-1.0"
+abstract: "A scalable and resumable geospatial pipeline for global road and Google Street View metadata intelligence."

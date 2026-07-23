@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="390" viewBox="0 0 1500 390">
+<rect width="1500" height="390" rx="24" fill="#f7fafc"/>
+<text x="55" y="55" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#071B2A">ViaCrop processing architecture</text>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+  <g fill="#0D2B3D" stroke="#20B46A" stroke-width="3">
+    <rect x="30" y="110" width="180" height="150" rx="16"/>
+    <rect x="240" y="110" width="180" height="150" rx="16"/>
+    <rect x="450" y="110" width="180" height="150" rx="16"/>
+    <rect x="660" y="110" width="180" height="150" rx="16"/>
+    <rect x="870" y="110" width="180" height="150" rx="16"/>
+    <rect x="1080" y="110" width="180" height="150" rx="16"/>
+    <rect x="1290" y="110" width="175" height="150" rx="16"/>
+  </g>
+  <g fill="#F7FAFC" font-weight="700" font-size="22">
+    <text x="120" y="147">STEP 0</text><text x="330" y="147">STEP 1</text><text x="540" y="147">STEP 2A</text>
+    <text x="750" y="147">STEP 2</text><text x="960" y="147">STEP 3</text><text x="1170" y="147">STEP 4</text><text x="1378" y="147">OUTPUTS</text>
+  </g>
+  <g fill="#C8D9E6" font-size="18">
+    <text x="120" y="187">Discover &amp;</text><text x="120" y="213">download roads</text>
+    <text x="330" y="187">Prepare</text><text x="330" y="213">road network</text>
+    <text x="540" y="187">Analyze segment</text><text x="540" y="213">lengths</text>
+    <text x="750" y="187">Generate</text><text x="750" y="213">probe points</text>
+    <text x="960" y="187">Query GSV</text><text x="960" y="213">metadata</text>
+    <text x="1170" y="187">Build GSV</text><text x="1170" y="213">road network</text>
+    <text x="1378" y="187">GeoPackage</text><text x="1378" y="213">CSV • logs</text>
+  </g>
+</g>
+<g stroke="#8FD12A" stroke-width="6" fill="none" stroke-linecap="round">
+  <path d="M210 185 H232"/><path d="M420 185 H442"/><path d="M630 185 H652"/>
+  <path d="M840 185 H862"/><path d="M1050 185 H1072"/><path d="M1260 185 H1282"/>
+</g>
+<path d="M880 305 C970 355 1080 355 1170 305" fill="none" stroke="#F59E0B" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="1025" y="372" font-family="Arial, sans-serif" text-anchor="middle" font-size="20" font-weight="700" fill="#071B2A">Parallel Step 3 • Automatic Step 4 • Resumable execution</text>
+</svg>

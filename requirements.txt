@@ -1,0 +1,8 @@
+geopandas>=0.14
+pandas>=2.0
+shapely>=2.0
+requests>=2.31
+pyogrio>=0.7
+fiona>=1.9
+openpyxl>=3.1
+pycountry>=23.12
